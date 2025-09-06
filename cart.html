@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Cart - FRESH FINDS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <div class="logo">
+        <h1>FRESH FINDS</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </nav>
+      <div class="search-bar">
+        <input type="text" placeholder="Search dishes...">
+        <button>Search</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="cart-page-container">
+      <div class="cart-items-section">
+        <h2>Your Cart</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>INGREDIENT</th>
+              <th>PRICE</th>
+              <th>QUANTITY</th>
+              <th>TOTAL</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <img src="biryani.png" alt="Ingredient 1" class="cart-product-image">
+                <div class="cart-product-details">
+                  <p>Ingredient Name 1</p>
+                  <p>Ingredient ID 1</p>
+                  <p>Quantity: 100g</p>
+                </div>
+                <button class="remove-item-button">X</button>
+              </td>
+              <td>₹5.00</td>
+              <td>
+                <button class="quantity-button">-</button>
+                <span>02</span>
+                <button class="quantity-button">+</button>
+              </td>
+              <td>₹10.00</td>
+            </tr>
+            <tr>
+              <td>
+                <img src="baghara.png" alt="Ingredient 2" class="cart-product-image">
+                <div class="cart-product-details">
+                  <p>Ingredient Name 2</p>
+                  <p>Ingredient ID 2</p>
+                  <p>Quantity: 250g</p>
+                </div>
+                <button class="remove-item-button">X</button>
+              </td>
+              <td>₹8.00</td>
+              <td>
+                <button class="quantity-button">-</button>
+                <span>01</span>
+                <button class="quantity-button">+</button>
+              </td>
+              <td>₹8.00</td>
+            </tr>
+            <tr>
+              <td>
+                <img src="biryani.png" alt="Ingredient 3" class="cart-product-image">
+                <div class="cart-product-details">
+                  <p>Ingredient Name 3</p>
+                  <p>Ingredient ID 3</p>
+                  <p>Quantity: 500g</p>
+                </div>
+                <button class="remove-item-button">X</button>
+              </td>
+              <td>₹12.00</td>
+              <td>
+                <button class="quantity-button">-</button>
+                <span>03</span>
+                <button class="quantity-button">+</button>
+              </td>
+              <td>₹36.00</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="cart-actions">
+          <button class="update-cart-button">Update Cart</button>
+          <button class="continue-shopping-button">Continue Shopping</button>
+        </div>
+      </div>
+      <div class="cart-summary-section">
+        <div class="discount-promo-code">
+          <h2>Discount / Promo Code</h2>
+          <p>Don't have any code yet? <a href="#">Go to our promotional program</a></p>
+          <div class="promo-code-input">
+            <input type="text" placeholder="Promo Code Here">
+            <button class="apply-button">Apply</button>
+          </div>
+        </div>
+        <div class="subtotal">
+          <p>Subtotal</p>
+          <p>₹54.00</p>
+        </div>
+        <div class="shipping">
+          <label><input type="radio" name="shipping" value="flat-rate" checked> Flat rate: ₹5.00</label>
+          <label><input type="radio" name="shipping" value="free-shipping"> Free Shipping</label>
+        </div>
+        <div class="address">
+          <p>Address:</p>
+          <p>Your Address Here</p>
+          <a href="#">Change Address</a>
+        </div>
+        <div class="total">
+          <p>Total</p>
+          <p>₹59.00</p>
+        </div>
+        <button class="checkout-button">Checkout</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 FRESH FINDS Ingredients Delivery</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

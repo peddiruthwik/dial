@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>French Dishes - FRESH FINDS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <div class="logo">
+        <h1>FRESH FINDS</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </nav>
+      <div class="search-bar">
+        <input type="text" placeholder="Search dishes...">
+        <button>Search</button>
+      </div>
+    </div>
+  </header>
+  <section class="categories-section">
+    <h2>Food Styles</h2>
+    <div class="categories-container">
+      <ul class="categories-list">
+        <li class="category-item">
+          <a href="indian.html"><img src="INDIAN.png" alt="Indian"></a>
+          <p>Indian</p>
+        </li>
+        <li class="category-item">
+          <a href="italian.html"><img src="ITALIAN.png" alt="Italian"></a>
+          <p>Italian</p>
+        </li>
+        <li class="category-item">
+          <a href="chinese.html"><img src="CHINESE.png" alt="Chinese"></a>
+          <p>Chinese</p>
+        </li>
+        <li class="category-item">
+          <a href="mexican.html"><img src="MEXICAN.png" alt="Mexican"></a>
+          <p>Mexican</p>
+        </li>
+        <li class="category-item">
+          <a href="american.html"><img src="AMERICAN.png" alt="American"></a>
+          <p>American</p>
+        </li>
+        <li class="category-item">
+          <a href="japanese.html"><img src="JAPANISE.png" alt="Japanese"></a>
+          <p>Japanese</p>
+        </li>
+        <li class="category-item">
+          <a href="thai.html"><img src="THAI.png" alt="Thai"></a>
+          <p>Thai</p>
+        </li>
+        <li class="category-item">
+          <a href="mediterranean.html"><img src="Mediterranean.png" alt="Mediterranean"></a>
+          <p>Mediterranean</p>
+        </li>
+        <li class="category-item" style="transform: scale(1.2);">
+          <img src="French.png" alt="French">
+          <p>French</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <main>
+    <div id="dish-list">
+      <div class="dish-item" data-dish-name="Crème brûlée" data-dish-image="creme_brulee.jpg" data-dish-description="Rich custard base topped with a contrasting layer of hard caramel." data-dish-ingredients="heavy cream,egg yolks,sugar,vanilla extract">
+        <img src="[path to crème brûlée image]" alt="Crème brûlée">
+        <h3>Crème brûlée</h3>
+        <p>A classic French dessert.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Soupe à l'oignon gratinée" data-dish-image="french_onion_soup.jpg" data-dish-description="French onion soup." data-dish-ingredients="onions,beef broth,baguette,gruyere cheese">
+        <img src="[path to french onion soup image]" alt="Soupe à l'oignon gratinée">
+        <h3>Soupe à l'oignon gratinée</h3>
+        <p>A flavorful and comforting soup.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Boeuf bourguignon" data-dish-image="beef_bourguignon.jpg" data-dish-description="Beef stew braised in red wine with bacon, onions, and mushrooms." data-dish-ingredients="beef,red wine,bacon,onions,mushrooms,carrots">
+        <img src="[path to beef bourguignon image]" alt="Boeuf bourguignon">
+        <h3>Boeuf bourguignon</h3>
+        <p>A hearty and flavorful stew.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Coq au vin" data-dish-image="coq_au_vin.jpg" data-dish-description="Chicken braised in red wine with bacon, onions, and mushrooms." data-dish-ingredients="chicken,red wine,bacon,onions,mushrooms,carrots">
+        <img src="[path to coq au vin image]" alt="Coq au vin">
+        <h3>Coq au vin</h3>
+        <p>A classic French chicken dish.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Ratatouille" data-dish-image="ratatouille.jpg" data-dish-description="Stewed vegetables with tomatoes, eggplant, zucchini, and bell peppers." data-dish-ingredients="tomatoes,eggplant,zucchini,bell peppers,onions,garlic,herbs">
+        <img src="[path to ratatouille image]" alt="Ratatouille">
+        <h3>Ratatouille</h3>
+        <p>A colorful and flavorful vegetable dish.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Croque monsieur" data-dish-image="croque_monsieur.jpg" data-dish-description="Grilled ham and cheese sandwich with béchamel sauce." data-dish-ingredients="bread,ham,cheese,bechamel sauce">
+        <img src="[path to croque monsieur image]" alt="Croque monsieur">
+        <h3>Croque monsieur</h3>
+        <p>A classic French sandwich.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Quiche Lorraine" data-dish-image="quiche_lorraine.jpg" data-dish-description="Savory tart with bacon, eggs, and cheese." data-dish-ingredients="pastry dough,bacon,eggs,cheese,cream">
+        <img src="[path to quiche lorraine image]" alt="Quiche Lorraine">
+        <h3>Quiche Lorraine</h3>
+        <p>A popular French dish.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Crêpes" data-dish-image="crepes.jpg" data-dish-description="Thin pancakes that can be filled with sweet or savory ingredients." data-dish-ingredients="flour,eggs,milk,butter">
+        <img src="[path to crêpes image]" alt="Crêpes">
+        <h3>Crêpes</h3>
+        <p>A versatile French dish.</p>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2024 FRESH FINDS Ingredients Delivery</p>
+  </footer>
+  <div id="dish-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <h2 id="modal-dish-name"></h2>
+      <img id="modal-dish-image" src="" alt="">
+      <p id="modal-dish-description"></p>
+      <h3>Ingredients:</h3>
+      <div id="modal-ingredient-list"></div>
+      <button id="modal-add-to-cart">Add Selected Ingredients to Cart</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

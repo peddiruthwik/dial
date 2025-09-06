@@ -1,0 +1,544 @@
+/* Basic Reset and General Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+  }
+  
+  header {
+    background-color: #fff;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  
+  .header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo h1 {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    font-weight: 700;
+    color: #333;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+  }
+  
+  nav li {
+    margin-left: 20px;
+  }
+  
+  nav a {
+    text-decoration: none;
+    color: #555;
+    transition: color 0.3s ease;
+  }
+  
+  nav a:hover {
+    color: #007bff;
+  }
+  
+  .search-bar {
+    display: flex;
+  }
+  
+  .search-bar input[type="text"] {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+  }
+  
+  .search-bar button {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .search-bar button:hover {
+    background-color: #0056b3;
+  }
+  
+  #dish-list {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  
+  .dish-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+  
+  .dish-item:hover {
+    transform: translateY(-5px);
+  }
+  
+  .dish-item img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 10px;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #f0f0f0;
+    border-top: 1px solid #ddd;
+  }
+  
+  /* Modal Styles */
+  .modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
+  }
+  
+  .modal-content {
+    background-color: #fff;
+    margin: 10% auto;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 600px;
+    position: relative;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  .close-button {
+    color: #888;
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s ease;
+  }
+  
+  .close-button:hover,
+  .close-button:focus {
+    color: #333;
+  }
+  
+  #modal-dish-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+  }
+  
+  #modal-ingredient-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  
+  .ingredient-item {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    padding: 8px;
+    border-radius: 4px;
+  }
+  
+  .ingredient-item img {
+    max-height: 40px;
+    margin-right: 8px;
+  }
+  
+  #modal-ingredient-list label {
+    display: flex;
+    align-items: center;
+  }
+  
+  #modal-ingredient-list label img {
+    margin-left: 5px;
+  }
+  
+  #modal-add-to-cart {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+  }
+  
+  #modal-add-to-cart:hover {
+    background-color: #0056b3;
+  }
+  /* ... (Your existing general styles for body, header, nav, etc.) ... */
+
+/* Login Page Specific Styles - Two Column Layout */
+.login-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two equal columns */
+  min-height: calc(100vh - 120px); /* Adjust 120px based on header and footer height */
+}
+
+.left-column {
+  background-color: #A8D5C2; /* Light green background */
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.bird-illustration {
+  max-width: 200px; /* Adjust size as needed */
+  margin-bottom: 30px;
+}
+
+.left-text h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.left-text p {
+  font-size: 16px;
+  color: #555;
+  text-align: center;
+}
+
+.right-column {
+  background-color: #f9f9f9; /* Light gray background */
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-form {
+  max-width: 300px;
+}
+
+.login-form h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.login-form button[type="submit"] {
+  width: 100%;
+  padding: 14px;
+  background-color: #333; /* Dark gray button */
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.forgot-password {
+  display: block;
+  text-align: right;
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.social-login {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.social-login p {
+  margin-bottom: 15px;
+}
+
+.google-login {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  padding: 12px;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.create-account {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+/* ... (Your existing general styles and login page styles) ... */
+
+/* Register Page Specific Styles - Two Column Layout */
+.register-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: calc(100vh - 120px); /* Adjust 120px based on header and footer height */
+}
+
+/* ... (rest of the CSS for left-column, chef-illustration, right-column, etc. can be reused from the login page styles) ... */
+
+.register-form {
+  max-width: 300px;
+}
+
+.register-form h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.register-form input[type="text"],
+.register-form input[type="email"],
+.register-form input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.register-form button[type="submit"] {
+  width: 100%;
+  padding: 14px;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+/* Basic Reset and General Styles */
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ... (rest of your general styles for header, nav, etc.) ... */
+
+/* Login Page Specific Styles - Two Column Layout */
+.login-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two equal columns */
+  min-height: calc(100vh - 120px); /* Adjust 120px based on header and footer height */
+}
+
+.left-column {
+  background-color: #A8D5C2; /* Light green background */
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.chef-illustration {
+  max-width: 200px; /* Adjust size as needed */
+  margin-bottom: 30px;
+}
+
+/* ... (Your existing general styles and login/register page styles) ... */
+
+/* Forgot Password Page Specific Styles - Two Column Layout */
+.forgot-password-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: calc(100vh - 120px); /* Adjust 120px based on header and footer height */
+}
+
+/* ... (rest of the CSS for left-column, chef-illustration, right-column, etc. can be reused from the login/register page styles) ... */
+
+.forgot-password-form {
+  max-width: 380px;
+}
+
+.forgot-password-form h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.forgot-password-form input[type="email"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.forgot-password-form button[type="submit"] {
+  width: 100%;
+  padding: 14px;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+  /* ... (Your existing general styles and login/register/forgot password page styles) ... */
+
+/* Cart Page Specific Styles - Two Column Layout */
+.cart-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: calc(100vh - 120px); /* Adjust 120px based on header and footer height */
+}
+
+/* ... (rest of the CSS for left-column, chef-illustration, right-column, etc. can be reused from the login/register page styles) ... */
+
+.cart-content {
+  max-width: 380px; /* Match the width of the forms on other pages */
+}
+
+.cart-content h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+/* ... (Your existing general styles and login/register/forgot password page styles) ... */
+
+/* Cart Page Specific Styles - Single Column Layout */
+.cart-page-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  min-height: calc(100vh - 120px); /* Adjust 120px based on header and footer height */
+  padding: 20px;
+}
+
+.cart-items-section {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.cart-items-section table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.cart-items-section th,
+.cart-items-section td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.cart-items-section th {
+  background-color: #f0f0f0;
+}
+
+.cart-product-image {
+  max-width: 80px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.cart-product-details {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.remove-item-button {
+  background-color: #ddd;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+/* ... (Your existing CSS) ... */
+
+/* Categories Section Styles */
+.categories-section {
+  padding: 20px;
+  background-color: #f9f9f9;
+}
+
+.categories-section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.categories-container {
+  overflow-x: auto; /* Enable horizontal scrolling */
+  white-space: nowrap; /* Prevent wrapping */
+  padding: 10px 0;
+}
+
+.categories-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+}
+
+.category-item {
+  margin-right: 20px;
+  text-align: center;
+}
+
+.category-item img {
+  width: 150px; /* Adjust size as needed */
+  height: 150px;
+  border-radius: 50%; /* Make images circular */
+  object-fit: cover; /* Maintain aspect ratio */
+  margin-bottom: 10px;
+}

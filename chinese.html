@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chinese Dishes - FRESH FINDS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <div class="logo">
+        <h1>FRESH FINDS</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </nav>
+      <div class="search-bar">
+        <input type="text" placeholder="Search dishes...">
+        <button>Search</button>
+      </div>
+    </div>
+  </header>
+  <section class="categories-section">
+    <h2>Food Styles</h2>
+    <div class="categories-container">
+      <ul class="categories-list">
+        <li class="category-item">
+          <a href="indian.html"><img src="INDIAN.png" alt="Indian"></a>
+          <p>Indian</p>
+        </li>
+        <li class="category-item">
+          <a href="italian.html"><img src="ITALIAN.png" alt="Italian"></a>
+          <p>Italian</p>
+        </li>
+        <li class="category-item" style="transform: scale(1.2);">
+          <img src="CHINESE.png" alt="Chinese">
+          <p>Chinese</p>
+        </li>
+        <li class="category-item">
+          <a href="mexican.html"><img src="MEXICAN.png" alt="Mexican"></a>
+          <p>Mexican</p>
+        </li>
+        <li class="category-item">
+          <a href="american.html"><img src="AMERICAN.png" alt="American"></a>
+          <p>American</p>
+        </li>
+        <li class="category-item">
+          <a href="japanese.html"><img src="JAPANISE.png" alt="Japanese"></a>
+          <p>Japanese</p>
+        </li>
+        <li class="category-item">
+          <a href="thai.html"><img src="THAI.png" alt="Thai"></a>
+          <p>Thai</p>
+        </li>
+        <li class="category-item">
+          <a href="mediterranean.html"><img src="Mediterranean.png" alt="Mediterranean"></a>
+          <p>Mediterranean</p>
+        </li>
+        <li class="category-item">
+          <a href="french.html"><img src="French.png" alt="French"></a>
+          <p>French</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <main>
+    <div id="dish-list">
+      <div class="dish-item" data-dish-name="Kung Pao Chicken" data-dish-image="kung_pao_chicken.jpg" data-dish-description="Stir-fried chicken with peanuts, vegetables, and chili peppers." data-dish-ingredients="chicken,peanuts,vegetables,chili peppers,soy sauce">
+        <img src="[path to kung pao chicken image]" alt="Kung Pao Chicken">
+        <h3>Kung Pao Chicken</h3>
+        <p>A classic spicy dish.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Mapo Tofu" data-dish-image="mapo_tofu.jpg" data-dish-description="Spicy and flavorful tofu dish with ground meat and chili bean sauce." data-dish-ingredients="tofu,ground meat,chili bean sauce,soy sauce">
+        <img src="[path to mapo tofu image]" alt="Mapo Tofu">
+        <h3>Mapo Tofu</h3>
+        <p>A Sichuan specialty.</p>
+      </div>
+       <div class="dish-item" data-dish-name="Sweet and Sour Pork" data-dish-image="sweet_and_sour_pork.jpg" data-dish-description="Crispy pork with a sweet and sour sauce, vegetables, and pineapple." data-dish-ingredients="pork,pineapple,vegetables,sweet and sour sauce">
+        <img src="[path to sweet and sour pork image]" alt="Sweet and Sour Pork">
+        <h3>Sweet and Sour Pork</h3>
+        <p>A popular Cantonese dish.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Dumplings" data-dish-image="dumplings.jpg" data-dish-description="Steamed or pan-fried dumplings filled with meat or vegetables." data-dish-ingredients="dumpling wrappers,ground meat,vegetables,soy sauce">
+        <img src="[path to dumplings image]" alt="Dumplings">
+        <h3>Dumplings</h3>
+        <p>A versatile and delicious dish.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Chow Mein" data-dish-image="chow_mein.jpg" data-dish-description="Stir-fried noodles with meat or vegetables." data-dish-ingredients="noodles,meat,vegetables,soy sauce">
+        <img src="[path to chow mein image]" alt="Chow Mein">
+        <h3>Chow Mein</h3>
+        <p>A classic noodle dish.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Peking Duck" data-dish-image="peking_duck.jpg" data-dish-description="Roasted duck with crispy skin, served with pancakes and hoisin sauce." data-dish-ingredients="duck,pancakes,hoisin sauce">
+        <img src="[path to peking duck image]" alt="Peking Duck">
+        <h3>Peking Duck</h3>
+        <p>A famous Beijing dish.</p>
+      </div>
+       <div class="dish-item" data-dish-name="Fried Rice" data-dish-image="fried_rice.jpg" data-dish-description="Stir-fried rice with eggs, vegetables, and meat." data-dish-ingredients="rice,eggs,vegetables,meat,soy sauce">
+        <img src="[path to fried rice image]" alt="Fried Rice">
+        <h3>Fried Rice</h3>
+        <p>A staple Chinese dish.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Spring Rolls" data-dish-image="spring_rolls.jpg" data-dish-description="Crispy spring rolls filled with vegetables." data-dish-ingredients="spring roll wrappers,vegetables,soy sauce">
+        <img src="[path to spring rolls image]" alt="Spring Rolls">
+        <h3>Spring Rolls</h3>
+        <p>A popular appetizer.</p>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2024 FRESH FINDS Ingredients Delivery</p>
+  </footer>
+  <div id="dish-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <h2 id="modal-dish-name"></h2>
+      <img id="modal-dish-image" src="" alt="">
+      <p id="modal-dish-description"></p>
+      <h3>Ingredients:</h3>
+      <div id="modal-ingredient-list"></div>
+      <button id="modal-add-to-cart">Add Selected Ingredients to Cart</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

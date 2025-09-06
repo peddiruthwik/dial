@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mexican Dishes - FRESH FINDS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <div class="logo">
+        <h1>FRESH FINDS</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </nav>
+      <div class="search-bar">
+        <input type="text" placeholder="Search dishes...">
+        <button>Search</button>
+      </div>
+    </div>
+  </header>
+  <section class="categories-section">
+    <h2>Food Styles</h2>
+    <div class="categories-container">
+      <ul class="categories-list">
+        <li class="category-item">
+          <a href="indian.html"><img src="INDIAN.png" alt="Indian"></a>
+          <p>Indian</p>
+        </li>
+        <li class="category-item">
+          <a href="italian.html"><img src="ITALIAN.png" alt="Italian"></a>
+          <p>Italian</p>
+        </li>
+        <li class="category-item">
+          <a href="chinese.html"><img src="CHINESE.png" alt="Chinese"></a>
+          <p>Chinese</p>
+        </li>
+        <li class="category-item" style="transform: scale(1.2);">
+          <img src="MEXICAN.png" alt="Mexican">
+          <p>Mexican</p>
+        </li>
+        <li class="category-item">
+          <a href="american.html"><img src="AMERICAN.png" alt="American"></a>
+          <p>American</p>
+        </li>
+        <li class="category-item">
+          <a href="japanese.html"><img src="JAPANISE.png" alt="Japanese"></a>
+          <p>Japanese</p>
+        </li>
+        <li class="category-item">
+          <a href="thai.html"><img src="THAI.png" alt="Thai"></a>
+          <p>Thai</p>
+        </li>
+        <li class="category-item">
+          <a href="mediterranean.html"><img src="Mediterranean.png" alt="Mediterranean"></a>
+          <p>Mediterranean</p>
+        </li>
+        <li class="category-item">
+          <a href="french.html"><img src="French.png" alt="French"></a>
+          <p>French</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <main>
+    <div id="dish-list">
+      <div class="dish-item" data-dish-name="Tacos" data-dish-image="tacos.jpg" data-dish-description="Corn or wheat tortillas filled with meat, vegetables, and salsa." data-dish-ingredients="tortillas,meat,vegetables,salsa">
+        <img src="[path to tacos image]" alt="Tacos">
+        <h3>Tacos</h3>
+        <p>A Mexican staple.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Enchiladas" data-dish-image="enchiladas.jpg" data-dish-description="Corn tortillas filled with meat or cheese, covered in sauce and cheese." data-dish-ingredients="tortillas,meat,cheese,sauce">
+        <img src="[path to enchiladas image]" alt="Enchiladas">
+        <h3>Enchiladas</h3>
+        <p>A cheesy and flavorful dish.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Guacamole" data-dish-image="guacamole.jpg" data-dish-description="Avocado-based dip with onions, tomatoes, and cilantro." data-dish-ingredients="avocado,onions,tomatoes,cilantro,lime juice">
+        <img src="[path to guacamole image]" alt="Guacamole">
+        <h3>Guacamole</h3>
+        <p>A classic Mexican dip.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Burritos" data-dish-image="burritos.jpg" data-dish-description="Large wheat tortillas filled with meat, rice, beans, and other ingredients." data-dish-ingredients="tortillas,meat,rice,beans">
+        <img src="[path to burritos image]" alt="Burritos">
+        <h3>Burritos</h3>
+        <p>A hearty and filling dish.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Quesadillas" data-dish-image="quesadillas.jpg" data-dish-description="Flour tortillas filled with cheese and grilled." data-dish-ingredients="tortillas,cheese">
+        <img src="[path to quesadillas image]" alt="Quesadillas">
+        <h3>Quesadillas</h3>
+        <p>A simple and delicious dish.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Salsa" data-dish-image="salsa.jpg" data-dish-description="Sauce made from tomatoes, onions, and chili peppers." data-dish-ingredients="tomatoes,onions,chili peppers,cilantro">
+        <img src="[path to salsa image]" alt="Salsa">
+        <h3>Salsa</h3>
+        <p>A versatile Mexican sauce.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Nachos" data-dish-image="nachos.jpg" data-dish-description="Tortilla chips topped with cheese, meat, and other toppings." data-dish-ingredients="tortilla chips,cheese,meat,beans,jalapenos">
+        <img src="[path to nachos image]" alt="Nachos">
+        <h3>Nachos</h3>
+        <p>A popular snack or appetizer.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Tamales" data-dish-image="tamales.jpg" data-dish-description="Masa (corn dough) filled with meat or vegetables, wrapped in corn husks and steamed." data-dish-ingredients="masa,meat,vegetables,corn husks">
+        <img src="[path to tamales image]" alt="Tamales">
+        <h3>Tamales</h3>
+        <p>A traditional Mexican dish.</p>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2024 FRESH FINDS Ingredients Delivery</p>
+  </footer>
+  <div id="dish-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <h2 id="modal-dish-name"></h2>
+      <img id="modal-dish-image" src="" alt="">
+      <p id="modal-dish-description"></p>
+      <h3>Ingredients:</h3>
+      <div id="modal-ingredient-list"></div>
+      <button id="modal-add-to-cart">Add Selected Ingredients to Cart</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

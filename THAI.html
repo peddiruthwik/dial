@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Thai Dishes - FRESH FINDS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <div class="logo">
+        <h1>FRESH FINDS</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </nav>
+      <div class="search-bar">
+        <input type="text" placeholder="Search dishes...">
+        <button>Search</button>
+      </div>
+    </div>
+  </header>
+  <section class="categories-section">
+    <h2>Food Styles</h2>
+    <div class="categories-container">
+      <ul class="categories-list">
+        <li class="category-item">
+          <a href="indian.html"><img src="INDIAN.png" alt="Indian"></a>
+          <p>Indian</p>
+        </li>
+        <li class="category-item">
+          <a href="italian.html"><img src="ITALIAN.png" alt="Italian"></a>
+          <p>Italian</p>
+        </li>
+        <li class="category-item">
+          <a href="chinese.html"><img src="CHINESE.png" alt="Chinese"></a>
+          <p>Chinese</p>
+        </li>
+        <li class="category-item">
+          <a href="mexican.html"><img src="MEXICAN.png" alt="Mexican"></a>
+          <p>Mexican</p>
+        </li>
+        <li class="category-item">
+          <a href="american.html"><img src="AMERICAN.png" alt="American"></a>
+          <p>American</p>
+        </li>
+        <li class="category-item">
+          <a href="japanese.html"><img src="JAPANISE.png" alt="Japanese"></a>
+          <p>Japanese</p>
+        </li>
+        <li class="category-item" style="transform: scale(1.2);">
+          <img src="THAI.png" alt="Thai">
+          <p>Thai</p>
+        </li>
+        <li class="category-item">
+          <a href="mediterranean.html"><img src="Mediterranean.png" alt="Mediterranean"></a>
+          <p>Mediterranean</p>
+        </li>
+        <li class="category-item">
+          <a href="french.html"><img src="French.png" alt="French"></a>
+          <p>French</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <main>
+    <div id="dish-list">
+      <div class="dish-item" data-dish-name="Pad Thai" data-dish-image="pad_thai.jpg" data-dish-description="Stir-fried rice noodles with shrimp, tofu, peanuts, and bean sprouts." data-dish-ingredients="rice noodles,shrimp,tofu,peanuts,bean sprouts">
+        <img src="[path to pad thai image]" alt="Pad Thai">
+        <h3>Pad Thai</h3>
+        <p>A classic Thai noodle dish.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Green Curry" data-dish-image="green_curry.jpg" data-dish-description="Green curry with coconut milk, chicken, eggplant, and basil." data-dish-ingredients="coconut milk,green curry paste,chicken,eggplant,basil">
+        <img src="[path to green curry image]" alt="Green Curry">
+        <h3>Green Curry</h3>
+        <p>A flavorful and aromatic curry.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Tom Yum Soup" data-dish-image="tom_yum_soup.jpg" data-dish-description="Hot and sour soup with shrimp, lemongrass, and chili." data-dish-ingredients="shrimp,lemongrass,chili,lime juice">
+        <img src="[path to tom yum soup image]" alt="Tom Yum Soup">
+        <h3>Tom Yum Soup</h3>
+        <p>A spicy and refreshing soup.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Massaman Curry" data-dish-image="massaman_curry.jpg" data-dish-description="Mild curry with coconut milk, beef, potatoes, and peanuts." data-dish-ingredients="coconut milk,massaman curry paste,beef,potatoes,peanuts">
+        <img src="[path to massaman curry image]" alt="Massaman Curry">
+        <h3>Massaman Curry</h3>
+        <p>A rich and flavorful curry.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Mango Sticky Rice" data-dish-image="mango_sticky_rice.jpg" data-dish-description="Sweet sticky rice with fresh mango." data-dish-ingredients="sticky rice,mango,coconut milk,sugar">
+        <img src="[path to mango sticky rice image]" alt="Mango Sticky Rice">
+        <h3>Mango Sticky Rice</h3>
+        <p>A popular Thai dessert.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Pad See Ew" data-dish-image="pad_see_ew.jpg" data-dish-description="Stir-fried wide rice noodles with chicken, egg, and Chinese broccoli." data-dish-ingredients="wide rice noodles,chicken,egg,chinese broccoli,soy sauce">
+        <img src="[path to pad see ew image]" alt="Pad See Ew">
+        <h3>Pad See Ew</h3>
+        <p>A savory noodle dish.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Tom Kha Gai" data-dish-image="tom_kha_gai.jpg" data-dish-description="Coconut soup with chicken, galangal, and mushrooms." data-dish-ingredients="coconut milk,chicken,galangal,mushrooms,lemongrass">
+        <img src="[path to tom kha gai image]" alt="Tom Kha Gai">
+        <h3>Tom Kha Gai</h3>
+        <p>A creamy and aromatic soup.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Spring Rolls" data-dish-image="thai_spring_rolls.jpg" data-dish-description="Fresh spring rolls with vegetables and herbs." data-dish-ingredients="rice paper,vegetables,herbs,peanut sauce">
+        <img src="[path to thai spring rolls image]" alt="Spring Rolls">
+        <h3>Spring Rolls</h3>
+        <p>A light and refreshing appetizer.</p>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2024 FRESH FINDS Ingredients Delivery</p>
+  </footer>
+  <div id="dish-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <h2 id="modal-dish-name"></h2>
+      <img id="modal-dish-image" src="" alt="">
+      <p id="modal-dish-description"></p>
+      <h3>Ingredients:</h3>
+      <div id="modal-ingredient-list"></div>
+      <button id="modal-add-to-cart">Add Selected Ingredients to Cart</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

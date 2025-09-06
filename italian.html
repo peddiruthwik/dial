@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Italian Dishes - FRESH FINDS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <div class="logo">
+        <h1>FRESH FINDS</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </nav>
+      <div class="search-bar">
+        <input type="text" placeholder="Search dishes...">
+        <button>Search</button>
+      </div>
+    </div>
+  </header>
+  <section class="categories-section">
+    <h2>Food Styles</h2>
+    <div class="categories-container">
+      <ul class="categories-list">
+        <li class="category-item">
+          <a href="indian.html"><img src="INDIAN.png" alt="Indian"></a>
+          <p>Indian</p>
+        </li>
+        <li class="category-item" style="transform: scale(1.2);">
+          <img src="ITALIAN.png" alt="Italian">
+          <p>Italian</p>
+        </li>
+        <li class="category-item">
+          <a href="chinese.html"><img src="CHINESE.png" alt="Chinese"></a>
+          <p>Chinese</p>
+        </li>
+        <li class="category-item">
+          <a href="mexican.html"><img src="MEXICAN.png" alt="Mexican"></a>
+          <p>Mexican</p>
+        </li>
+        <li class="category-item">
+          <a href="american.html"><img src="AMERICAN.png" alt="American"></a>
+          <p>American</p>
+        </li>
+        <li class="category-item">
+          <a href="japanese.html"><img src="JAPANISE.png" alt="Japanese"></a>
+          <p>Japanese</p>
+        </li>
+        <li class="category-item">
+          <a href="thai.html"><img src="THAI.png" alt="Thai"></a>
+          <p>Thai</p>
+        </li>
+        <li class="category-item">
+          <a href="mediterranean.html"><img src="Mediterranean.png" alt="Mediterranean"></a>
+          <p>Mediterranean</p>
+        </li>
+        <li class="category-item">
+          <a href="french.html"><img src="French.png" alt="French"></a>
+          <p>French</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <main>
+    <div id="dish-list">
+      <div class="dish-item" data-dish-name="Spaghetti Bolognese" data-dish-image="spaghetti.jpg" data-dish-description="Classic Italian pasta dish with a hearty meat sauce." data-dish-ingredients="spaghetti,ground beef,tomatoes,onions,garlic,oregano">
+        <img src="https://i.pinimg.com/474x/8e/a1/38/8ea138d9fedca1f76cf4310b00e6c452.jpg" alt="Spaghetti Bolognese">
+        <h3>Spaghetti Bolognese</h3>
+        <p>A classic Italian comfort food.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Pizza Margherita" data-dish-image="pizza.jpg" data-dish-description="Classic Italian pizza with a simple and delicious combination of tomato sauce, mozzarella cheese, and fresh basil." data-dish-ingredients="pizza dough,tomato sauce,mozzarella,basil,olive oil">
+        <img src="https://i.pinimg.com/474x/30/2b/d3/302bd34ab158e93df6f4b7fcc0ce8b46.jpg" alt="Pizza Margherita">
+        <h3>Pizza Margherita</h3>
+        <p>The quintessential Italian pizza.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Lasagna" data-dish-image="lasagna.jpg" data-dish-description="Baked pasta dish with layers of meat sauce, cheese, and pasta sheets." data-dish-ingredients="pasta sheets,ground beef,tomatoes,ricotta cheese,mozzarella cheese">
+        <img src="https://i.pinimg.com/474x/84/cb/6f/84cb6f5fafeefb7d3ece4dbd0077683e.jpg" alt="Lasagna">
+        <h3>Lasagna</h3>
+        <p>A hearty and satisfying dish.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Risotto" data-dish-image="risotto.jpg" data-dish-description="Creamy rice dish cooked with broth and various ingredients." data-dish-ingredients="arborio rice,vegetable broth,parmesan cheese,white wine">
+        <img src="https://i.pinimg.com/474x/b1/5e/01/b15e0101dbb411cd650023721758ea12.jpg" alt="Risotto">
+        <h3>Risotto</h3>
+        <p>A versatile dish with endless variations.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Carbonara" data-dish-image="carbonara.jpg" data-dish-description="Pasta dish with eggs, pancetta, cheese, and black pepper." data-dish-ingredients="spaghetti,pancetta,eggs,parmesan cheese,black pepper">
+        <img src="https://i.pinimg.com/474x/28/25/f5/2825f5ba2c8ccb8231108f9507f49f14.jpg" alt="Carbonara">
+        <h3>Carbonara</h3>
+        <p>A rich and flavorful dish.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Tiramisu" data-dish-image="tiramisu.jpg" data-dish-description="Coffee-flavored dessert with ladyfingers, mascarpone cheese, and cocoa powder." data-dish-ingredients="ladyfingers,mascarpone cheese,espresso,eggs,sugar,cocoa powder">
+        <img src="https://i.pinimg.com/474x/5a/ab/67/5aab67c5763021c31786e7db42a646a9.jpg" alt="Tiramisu">
+        <h3>Tiramisu</h3>
+        <p>A classic Italian dessert.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Pesto" data-dish-image="pesto.jpg" data-dish-description="Sauce made with basil, pine nuts, garlic, parmesan cheese, and olive oil." data-dish-ingredients="basil,pine nuts,garlic,parmesan cheese,olive oil">
+        <img src="https://i.pinimg.com/474x/8a/f1/9e/8af19e2dbe2eedde0a8c5c7c43b28a0d.jpg" alt="Pesto">
+        <h3>Pesto</h3>
+        <p>A versatile sauce for pasta and more.</p>
+      </div>
+      <div class="dish-item" data-dish-name="Arancini" data-dish-image="arancini.jpg" data-dish-description="Fried rice balls with various fillings." data-dish-ingredients="rice,mozzarella cheese,meat sauce,breadcrumbs">
+        <img src="https://i.pinimg.com/474x/cb/20/85/cb20856d27f5f3cb5cb460a3942ca315.jpg" alt="Arancini">
+        <h3>Arancini</h3>
+        <p>A popular Italian snack or appetizer.</p>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2024 FRESH FINDS Ingredients Delivery</p>
+  </footer>
+  <div id="dish-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-button">&times;</span>
+      <h2 id="modal-dish-name"></h2>
+      <img id="modal-dish-image" src="" alt="">
+      <p id="modal-dish-description"></p>
+      <h3>Ingredients:</h3>
+      <div id="modal-ingredient-list"></div>
+      <button id="modal-add-to-cart">Add Selected Ingredients to Cart</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
